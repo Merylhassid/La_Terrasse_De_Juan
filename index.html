@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La terrasse de Juan — Juan-les-Pins</title>
+  <meta name="description" content="Superbe appartement 2 pièces avec grande terrasse de 20m² au cœur de Juan-les-Pins. Location courte durée. 200€/nuit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">La terrasse de Juan</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#description">Le Logement</a></li>
+        <li><a href="#calendar">Disponibilités</a></li>
+        <li><a href="#contact" class="nav__cta">Réserver</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero.jpg" alt="Terrasse de Juan" class="hero__img" id="heroImg" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__tag fade-up">Juan-les-Pins · Côte d'Azur</p>
+      <h1 class="hero__title fade-up">Maison<br /><em>La terrasse de Juan</em></h1>
+      <p class="hero__sub fade-up">Un appartement d'exception avec une terrasse de 20 m²<br />à 2 minutes des plages</p>
+      <div class="hero__actions fade-up">
+        <a href="#calendar" class="btn btn--light">Voir les disponibilités</a>
+        <a href="#contact" class="btn btn--outline-light">Contacter Claude</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Découvrir</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HIGHLIGHTS BANDE
+  ═══════════════════════════════════════ -->
+  <div class="highlights">
+    <div class="highlights__inner">
+      <div class="highlight reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <div>
+          <strong>Juan-les-Pins</strong>
+          <span>Centre-ville</span>
+        </div>
+      </div>
+      <div class="highlight reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <div>
+          <strong>55–60 m²</strong>
+          <span>Entièrement rénové</span>
+        </div>
+      </div>
+      <div class="highlight reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <div>
+          <strong>Terrasse 20 m²</strong>
+          <span>En plein cœur de ville</span>
+        </div>
+      </div>
+      <div class="highlight reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <div>
+          <strong>À 2 min à pied</strong>
+          <span>Plages &amp; gare SNCF</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       GALERIE
+  ═══════════════════════════════════════ -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Galerie</p>
+        <h2 class="section-title">Un appartement<br /><em>pensé dans les moindres détails</em></h2>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item gallery-item--featured reveal" data-index="0">
+          <img src="images/terrasse.jpg" alt="Terrasse" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span>Terrasse 20 m²</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-index="1">
+          <img src="images/salon.jpg" alt="Salon" loading="lazy" />
+          <div class="gallery-item__overlay"><span>Salon</span></div>
+        </div>
+        <div class="gallery-item reveal" data-index="2">
+          <img src="images/cuisine.jpg" alt="Cuisine" loading="lazy" />
+          <div class="gallery-item__overlay"><span>Cuisine</span></div>
+        </div>
+        <div class="gallery-item reveal" data-index="3">
+          <img src="images/chambre.jpg" alt="Chambre" loading="lazy" />
+          <div class="gallery-item__overlay"><span>Chambre</span></div>
+        </div>
+        <div class="gallery-item reveal" data-index="4">
+          <img src="images/sdb.jpg" alt="Salle de bain" loading="lazy" />
+          <div class="gallery-item__overlay"><span>Salle de bain</span></div>
+        </div>
+        <div class="gallery-item reveal" data-index="5">
+          <img src="images/exterieur.jpg" alt="" loading="lazy" />
+          <div class="gallery-item__overlay"><span> </span></div>
+        </div>
+        <div class="gallery-item reveal" data-index="6">
+          <img src="images/rue.jpg" alt="La rue" loading="lazy" />
+          <div class="gallery-item__overlay"><span>Rue semi-piétonne</span></div>
+        </div>
+        <div class="gallery-item reveal" data-index="7">
+          <img src="images/immeuble.jpg" alt="Immeuble" loading="lazy" />
+          <div class="gallery-item__overlay"><span>Immeuble sécurisé</span></div>
+        </div>
+      </div>
+      <div class="gallery-more reveal">
+        <button class="btn btn--beige" id="galleryMoreBtn">Voir toutes les photos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose">✕</button>
+    <button class="lightbox__prev" id="lightboxPrev">&#8592;</button>
+    <button class="lightbox__next" id="lightboxNext">&#8594;</button>
+    <div class="lightbox__content">
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       DESCRIPTION
+  ═══════════════════════════════════════ -->
+  <section class="section section--cream" id="description">
+    <div class="container">
+      <div class="description-layout">
+        <div class="description-text">
+          <div class="section-header reveal">
+            <p class="section-tag">Le Logement</p>
+            <h2 class="section-title">L'art de vivre<br /><em>sur la Côte d'Azur</em></h2>
+          </div>
+          <p class="description-lead reveal">
+            Superbe 2 pièces entièrement refait à neuf, climatisé et insonorisé, avec une décoration moderne et chic. Situé dans une rue semi-piétonne sécurisée, à 2 minutes à pied de la plage, de la gare SNCF et du Parc de la Pinède.
+          </p>
+
+          <div class="features-grid">
+            <div class="feature reveal">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v1m0 16v1M4.22 4.22l.707.707m12.727 12.727l.707.707M1 12h1m20 0h1M4.22 19.78l.707-.707m12.727-12.727l.707-.707"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+              <div>
+                <strong>Exposition plein Sud</strong>
+                <p>Pièce de vie lumineuse toute la journée</p>
+              </div>
+            </div>
+            <div class="feature reveal">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+              </div>
+              <div>
+                <strong>Cuisine équipée</strong>
+                <p>Four, plaques, réfrigérateur, lave-linge, lave-vaisselle</p>
+              </div>
+            </div>
+            <div class="feature reveal">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+              </div>
+              <div>
+                <strong>Smart TV + Canapé</strong>
+                <p>Salon confortable avec table 4 personnes</p>
+              </div>
+            </div>
+            <div class="feature reveal">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h20M2 12s3-4 10-4 10 4 10 4M2 12s3 4 10 4 10-4 10-4"/></svg>
+              </div>
+              <div>
+                <strong>Climatisation réversible</strong>
+                <p>Confort optimal été comme hiver</p>
+              </div>
+            </div>
+            <div class="feature reveal">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 16.5A4.5 4.5 0 0012 21a4.5 4.5 0 005-4.5V8.5"/><path d="M7 8.5V5.5a5 5 0 0110 0v3"/></svg>
+              </div>
+              <div>
+                <strong>Salle de bain moderne</strong>
+                <p>Douche, lavabo, WC, sèche-serviettes</p>
+              </div>
+            </div>
+            <div class="feature reveal">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <strong>Immeuble sécurisé</strong>
+                <p>Digicode + interphone</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="description-aside">
+          <div class="aside-card reveal">
+            <div class="aside-card__img-wrap">
+              <img src="images/terrasse.jpg" alt="Grande terrasse" loading="lazy" />
+            </div>
+            <div class="aside-card__body">
+              <p class="aside-card__tag">Point fort exclusif</p>
+              <h3>Grande Terrasse<br /><em>20 m²</em></h3>
+              <p>Une terrasse exceptionnelle en plein cœur de Juan-les-Pins — rare et unique à ce prix. Profitez du soleil méditerranéen depuis votre espace extérieur privé.</p>
+            </div>
+          </div>
+
+          <div class="location-card reveal">
+            <p class="section-tag">Situation idéale</p>
+            <ul class="location-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                <span><strong>2 min</strong> des plages de sable</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                <span><strong>2 min</strong> de la gare SNCF</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                <span><strong>2 min</strong> du Parc de la Pinède</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                <span>Commerces &amp; restaurants <strong>à pied</strong></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       CALENDRIER
+  ═══════════════════════════════════════ -->
+  <section class="section section--cream" id="calendar">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Disponibilités</p>
+        <h2 class="section-title">Vérifiez les dates<br /><em>disponibles</em></h2>
+      </div>
+      <div class="calendar-wrapper reveal">
+        <div class="calendar-legend">
+          <span class="legend-item"><span class="legend-dot legend-dot--available"></span>Disponible</span>
+          <span class="legend-item"><span class="legend-dot legend-dot--unavailable"></span>Réservé</span>
+          <span class="legend-item"><span class="legend-dot legend-dot--today"></span>Aujourd'hui</span>
+        </div>
+        <div class="calendar-container">
+          <div class="calendar-nav">
+            <button class="cal-btn" id="calPrev">&#8592;</button>
+            <h3 class="calendar-month" id="calendarMonth"></h3>
+            <button class="cal-btn" id="calNext">&#8594;</button>
+          </div>
+          <div class="calendar-grid">
+            <div class="calendar-weekdays">
+              <span>Lun</span><span>Mar</span><span>Mer</span>
+              <span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span>
+            </div>
+            <div class="calendar-days" id="calendarDays"></div>
+          </div>
+        </div>
+        <div class="calendar-cta reveal">
+          <p>Une date vous convient ?</p>
+          <a href="#contact" class="btn btn--dark">Contacter Claude pour réserver</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-text reveal">
+          <p class="section-tag">Contact</p>
+          <h2 class="section-title">Prêt à réserver ?<br /><em>Parlons-en.</em></h2>
+          <p class="contact-lead">Claude est disponible pour répondre à toutes vos questions et organiser votre séjour. Contactez-le directement par téléphone.</p>
+
+          <div class="contact-card">
+            <div class="contact-card__avatar">Y</div>
+            <div class="contact-card__info">
+              <strong>Claude</strong>
+              <span>Propriétaire · Juan-les-Pins</span>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:0698166180" class="btn btn--dark btn--large">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.07 12 19.79 19.79 0 011 3.18 2 2 0 013 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              Appeler Claude
+            </a>
+            <a href="sms:0698166180" class="btn btn--outline btn--large">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+              Envoyer un SMS
+            </a>
+          </div>
+
+          <div class="contact-tel-display">
+            <a href="tel:0698166180">06 98 16 61 80</a>
+          </div>
+        </div>
+
+        <div class="contact-map reveal">
+          <div class="map-placeholder">
+            <div class="map-pin">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <p class="map-address">
+              <strong>La terrasse de Juan</strong><br />
+              7 Avenue du Docteur Dhauteville<br />
+              Juan-les-Pins, 06160
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">La terrasse de Juan</div>
+      <p class="footer__address">7 Avenue du Docteur Dhauteville · Juan-les-Pins</p>
+      <p class="footer__copy">© 2026 La terrasse de Juan · Tous droits réservés</p>
+      <p class="footer__credit">Site réalisé par <a href="#" target="_blank">Melix Tech · melixtech.contact@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

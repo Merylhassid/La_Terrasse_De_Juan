@@ -1,0 +1,70 @@
+═══════════════════════════════════════════════════════════
+  MAISON AZURÉA TERRASSE — Guide de déploiement
+═══════════════════════════════════════════════════════════
+
+STRUCTURE DU PROJET :
+  index.html           ← Page principale
+  css/style.css        ← Design
+  js/main.js           ← Interactions + calendrier
+  images/              ← Vos photos (voir LISEZ-MOI-PHOTOS.txt)
+
+
+── OPTION 1 : Netlify Drop (GRATUIT, 30 secondes) ────────
+
+  1. Allez sur https://app.netlify.com/drop
+  2. Glissez-déposez le dossier "SITE LA TERRASSE DE JUAN"
+  3. Votre site est en ligne instantanément !
+  4. Vous obtenez une URL du type : https://amazing-xxx.netlify.app
+  5. Vous pouvez personnaliser l'URL depuis votre tableau de bord Netlify
+
+C'est la méthode la plus simple. Recommandée.
+
+
+── OPTION 2 : Vercel (GRATUIT) ──────────────────────────
+
+  1. Créez un compte sur https://vercel.com
+  2. Installez Vercel CLI : npm install -g vercel
+  3. Dans le dossier du projet, lancez : vercel
+  4. Suivez les instructions → URL générée automatiquement
+
+
+── OPTION 3 : GitHub Pages (GRATUIT) ────────────────────
+
+  1. Créez un repo GitHub nommé "maison-azurea-terrasse"
+  2. Uploadez tous les fichiers
+  3. Settings → Pages → Source : main → Save
+  4. URL : https://votrenom.github.io/maison-azurea-terrasse/
+
+
+── OPTION 4 : Nom de domaine personnalisé ───────────────
+
+  Exemples : maison-azurea.fr, terrasse-juan.fr
+
+  1. Achetez un domaine sur OVH ou Namecheap (~10€/an)
+  2. Hébergez avec Netlify ou Vercel (gratuit)
+  3. Configurez le DNS dans votre registrar
+  4. Vous aurez : https://maison-azurea.fr
+
+
+── MODIFIER LES DATES DU CALENDRIER ─────────────────────
+
+  Dans le fichier js/main.js, cherchez :
+
+  const UNAVAILABLE_DATES = new Set([
+    '2025-07-14', '2025-07-15', ...
+  ]);
+
+  Ajoutez ou retirez des dates au format 'YYYY-MM-DD'.
+  Les dates non listées s'affichent en VERT (disponible).
+  Les dates listées s'affichent en GRIS (réservé).
+
+
+── MODIFIER LES TARIFS ───────────────────────────────────
+
+  Dans index.html, cherchez "200" et "300" pour modifier les prix.
+
+
+── AJOUTER UN DOMAINE PERSONNALISÉ SUR NETLIFY ──────────
+
+  Dashboard Netlify → Domain management → Add custom domain
+  Puis chez votre registrar : CNAME → votre-site.netlify.app
